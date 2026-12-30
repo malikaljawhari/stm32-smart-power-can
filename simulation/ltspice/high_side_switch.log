@@ -1,0 +1,17 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\m4l1k\Documents\GitHub\stm32-smart-power-can\simulation\ltspice\high_side_switch.net
+Start Time: Tue Dec 29 21:00:00 2026
+solver = Normal
+Maximum thread count: 6
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.163 seconds.
+Total iterations: 3294
+
+Files loaded:
+C:\Users\m4l1k\Documents\GitHub\stm32-smart-power-can\simulation\ltspice\high_side_switch.net
+C:\Users\m4l1k\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\m4l1k\AppData\Local\LTspice\lib\cmp\standard.mos
+
