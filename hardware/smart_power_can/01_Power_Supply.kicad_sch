@@ -2044,6 +2044,24 @@
 		(uuid "546f26aa-3853-4a45-91da-d0b1109b6186")
 	)
 	(junction
+		(at 175.26 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55049e2e-8adf-4d64-9faf-afefd151960b")
+	)
+	(junction
+		(at 227.33 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56ca95a3-ab8f-406c-84ec-210be21e1dde")
+	)
+	(junction
+		(at 92.71 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c625ff1-8a00-4369-838b-0b34b7739d18")
+	)
+	(junction
 		(at 203.2 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2297,6 +2315,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 111.76) (xy 92.71 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "643a80c8-8108-45fc-b995-b08c1b716849")
+	)
+	(wire
+		(pts
 			(xy 119.38 97.79) (xy 107.95 97.79)
 		)
 		(stroke
@@ -2354,6 +2382,26 @@
 			(type default)
 		)
 		(uuid "7cbc007f-7308-499f-8f47-4e25ad4dd275")
+	)
+	(wire
+		(pts
+			(xy 175.26 115.57) (xy 182.88 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f2cc28e-7656-45da-9edc-e903d1975b08")
+	)
+	(wire
+		(pts
+			(xy 227.33 113.03) (xy 232.41 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "825fdfc7-6570-4bc3-b81e-bb7e15c1282d")
 	)
 	(wire
 		(pts
@@ -2427,7 +2475,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 113.03) (xy 232.41 113.03)
+			(xy 224.79 113.03) (xy 227.33 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2517,7 +2565,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 114.3) (xy 107.95 114.3)
+			(xy 90.17 114.3) (xy 92.71 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2567,6 +2615,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 110.49) (xy 227.33 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfc6c991-d6a9-42fd-bc4e-bda7fd0bd04e")
+	)
+	(wire
+		(pts
 			(xy 102.87 114.3) (xy 102.87 116.84)
 		)
 		(stroke
@@ -2587,13 +2645,23 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 115.57) (xy 182.88 115.57)
+			(xy 173.99 115.57) (xy 175.26 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "dbaaf589-1a49-4d8c-a28d-8e6875f17cd4")
+	)
+	(wire
+		(pts
+			(xy 176.53 113.03) (xy 175.26 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd000786-b094-4d0b-b61d-bb95d9a9902b")
 	)
 	(wire
 		(pts
@@ -2614,6 +2682,16 @@
 			(type default)
 		)
 		(uuid "e7fa8eae-b123-48bb-8422-92d159800105")
+	)
+	(wire
+		(pts
+			(xy 92.71 114.3) (xy 107.95 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eadf6009-1867-4b49-8bec-3c5e604e5d48")
 	)
 	(wire
 		(pts
@@ -2655,35 +2733,77 @@
 		)
 		(uuid "775c8de7-04e8-4f02-89e2-0cf4f89b33dc")
 	)
-	(label "+5V"
-		(at 175.26 115.57 0)
+	(global_label "+24V_BUS"
+		(shape input)
+		(at 93.98 111.76 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "95784b07-d80d-4039-825d-65570168c814")
+		(uuid "9716ff6b-3d27-4d23-a388-e2686149fa64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.8228 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "+3.3V"
-		(at 226.06 113.03 0)
+	(global_label "+3.3V"
+		(shape input)
+		(at 228.6 110.49 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "bdd65541-d0f8-411d-9755-579df8c32642")
+		(uuid "e3311d24-4045-4ab4-9c47-74334dc6e47c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 237.27 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "+24V_BUS"
-		(at 92.71 114.3 0)
+	(global_label "+5V"
+		(shape input)
+		(at 176.53 113.03 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "f9a71280-3edf-4c1f-89b6-d45e5be85b20")
+		(uuid "f7889fbd-1a73-4216-bc5b-69fa72a3d852")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.3857 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")

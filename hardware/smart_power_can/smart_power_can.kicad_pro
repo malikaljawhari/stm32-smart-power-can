@@ -430,7 +430,7 @@
         "uuid": "9d96d833-2121-4541-919a-2e0f09bc67d5"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR4-15,C1-10,L1,R2-3,U1-2",
+    "used_designators": "#FLG1-2,#PWR4-22,C1-11,D3-4,J2,L1,Q2-3,R2-8,U1-3",
     "variants": []
   },
   "sheets": [
@@ -441,6 +441,10 @@
     [
       "c4db2f28-4216-4d35-bfb5-1045969f1727",
       "01_Power_Supply"
+    ],
+    [
+      "79648248-b613-4b84-9008-94c552c62b0c",
+      "02_Load_Switch_Sense"
     ]
   ],
   "text_variables": {},

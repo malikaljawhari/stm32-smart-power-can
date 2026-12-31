@@ -6,6 +6,52 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 138.43 82.55)
+		(size 31.75 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "79648248-b613-4b84-9008-94c552c62b0c")
+		(property "Sheetname" "02_Load_Switch_Sense"
+			(at 138.43 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_Load_Switch_Sense.kicad_sch"
+			(at 138.43 93.2946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart_power_can"
+				(path "/9d96d833-2121-4541-919a-2e0f09bc67d5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 96.52 82.55)
 		(size 31.75 10.16)
 		(exclude_from_sim no)
