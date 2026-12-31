@@ -52,6 +52,52 @@
 		)
 	)
 	(sheet
+		(at 181.61 82.55)
+		(size 31.75 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a9406099-e674-4ef5-8cd5-69e62d0bcc75")
+		(property "Sheetname" "03_MCU_Flash"
+			(at 181.61 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_MCU_Flash.kicad_sch"
+			(at 181.61 93.2946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart_power_can"
+				(path "/9d96d833-2121-4541-919a-2e0f09bc67d5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 96.52 82.55)
 		(size 31.75 10.16)
 		(exclude_from_sim no)

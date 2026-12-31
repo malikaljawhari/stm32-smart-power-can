@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "aae86012-bd1f-44c4-b632-9ee746d3ac7a")
+	(uuid "54e811df-5b02-4d61-8d4a-fc959e9df739")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"

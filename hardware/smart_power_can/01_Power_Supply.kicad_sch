@@ -2080,6 +2080,12 @@
 		(uuid "c2d14d4a-1c90-4337-8c5d-ab155d418f0f")
 	)
 	(junction
+		(at 123.19 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb7ce609-a23d-4d47-a680-61eed50dec82")
+	)
+	(junction
 		(at 232.41 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2090,6 +2096,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ceda2831-8351-4a67-8643-d23506ba3bc5")
+	)
+	(junction
+		(at 208.28 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0c37d34-46f3-458e-8d42-7aa07d1f25b7")
 	)
 	(junction
 		(at 193.04 115.57)
@@ -2315,6 +2327,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 109.22) (xy 208.28 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ae5d1d-bfa9-473e-a51f-44e77e25bae2")
+	)
+	(wire
+		(pts
 			(xy 93.98 111.76) (xy 92.71 114.3)
 		)
 		(stroke
@@ -2475,6 +2497,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 109.22) (xy 121.92 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919b0f43-ddd7-4db3-8e8a-4b629fa5b45b")
+	)
+	(wire
+		(pts
 			(xy 224.79 113.03) (xy 227.33 113.03)
 		)
 		(stroke
@@ -2575,7 +2607,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 109.22) (xy 121.92 109.22)
+			(xy 124.46 109.22) (xy 123.19 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2692,6 +2724,16 @@
 			(type default)
 		)
 		(uuid "eadf6009-1867-4b49-8bec-3c5e604e5d48")
+	)
+	(wire
+		(pts
+			(xy 123.19 100.33) (xy 123.19 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efd77689-52dd-40c6-b94b-5589ae741858")
 	)
 	(wire
 		(pts
@@ -3533,6 +3575,84 @@
 			(project "smart_power_can"
 				(path "/9d96d833-2121-4541-919a-2e0f09bc67d5/c4db2f28-4216-4d35-bfb5-1045969f1727"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 208.28 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3abab998-bbdf-4876-b709-5a349c98bb9b")
+		(property "Reference" "#FLG04"
+			(at 208.28 107.315 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 208.28 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 208.28 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2845acee-3385-4e34-8a05-544b94f6eecc")
+		)
+		(instances
+			(project "smart_power_can"
+				(path "/9d96d833-2121-4541-919a-2e0f09bc67d5/c4db2f28-4216-4d35-bfb5-1045969f1727"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -5628,6 +5748,84 @@
 			(project "smart_power_can"
 				(path "/9d96d833-2121-4541-919a-2e0f09bc67d5/c4db2f28-4216-4d35-bfb5-1045969f1727"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 123.19 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e59d3316-2255-451f-a6b9-a956c28728d9")
+		(property "Reference" "#FLG03"
+			(at 123.19 98.425 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 123.19 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 123.19 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61ca05d2-d76d-4ad2-a656-cb37c638e60c")
+		)
+		(instances
+			(project "smart_power_can"
+				(path "/9d96d833-2121-4541-919a-2e0f09bc67d5/c4db2f28-4216-4d35-bfb5-1045969f1727"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
